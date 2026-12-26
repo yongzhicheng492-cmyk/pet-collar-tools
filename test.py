@@ -1,5 +1,6 @@
 from pathlib import Path
 import os
+from urllib.parse import urlsplit, parse_qs
 from playwright.sync_api import sync_playwright
 
 with sync_playwright() as pw:
@@ -9,6 +10,12 @@ with sync_playwright() as pw:
         errors = []
         page.on("pageerror", lambda err: errors.append(err))
         page.goto(Path("index.html").resolve().as_uri())
+        guides = page.locator(".guide a, #engrave a[href*='/products/personalized-pet-tags']")
+        assert guides.count() == 4
+        for guide in guides.all():
+            url = urlsplit(guide.get_attribute("href"))
+            assert url.hostname == "darkpawpet.com"
+            assert parse_qs(url.query)["utm_source"] == ["pet_collar_tools"]
         page.click("#sample")
         assert page.locator("#matches a").count()==4
         assert "S (26–42 cm) · M (31–50 cm)" in page.inner_text("#matches")
