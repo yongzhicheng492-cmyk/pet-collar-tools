@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dog Collar Size Calculator & Pet Engraving Preview | DarkPawPet</title>
+<meta name="description" content="Compare dog collar sizes in inches or centimeters across four DarkPawPet styles. Preview a name and phone number, then compare five materials and engraving positions.">
+<meta name="referrer" content="no-referrer">
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:0 5% 40px;background:#faf7ef;color:#213a32;font:16px/1.5 Arial,sans-serif}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}header{padding:22px 0;border-bottom:1px solid #d9d9cb}strong{font-size:20px;letter-spacing:-1px}a{color:inherit;text-underline-offset:4px}h1,h2,h3{font:normal  clamp(38px,6vw,70px)/1.03 Georgia;margin:14px 0;letter-spacing:-.04em}h2{font-size:32px}h3{font-size:24px}p{margin:10px 0}small,footer{font-size:14px;color:#496158}main{padding-top:36px}nav{justify-content:start;gap:5px;margin:25px 0 15px}button,input,select,.cta{font:inherit;color:inherit;border:1px solid #cacfc7;border-radius:10px;background:white;padding:12px;max-width:100%;min-width:0}button,select,.cta{cursor:pointer}button[aria-current],.cta{background:#183e35;color:white;border-color:#183e35}.cta{display:inline-block;text-decoration:none;margin-top:16px}button:hover,.cta:hover{box-shadow:0 0 0 2px #bc834a}section{background:white;border-radius:22px;border:1px solid #e4e1d7;overflow:hidden}.pane{padding:clamp(18px,3vw,36px)}.split{display:grid;grid-template-columns:1fr 1.2fr}.green{background:#e5ede3}label{display:block;font-weight:bold;font-size:14px;margin:15px 0 5px}input,select{width:100%}#unit{width:85px}#measure{font-size:22px}#matches>div,.item{padding:13px 0;border-bottom:1px solid #becdc1}#matches a{font-weight:bold}#matches small{display:block}.stage{display:flex;flex-direction:column;justify-content:center;background:#efe5d5;text-align:center;overflow:hidden;min-width:0}.strap{background:#80452f;padding:8px 0;margin:30px 0;box-shadow:0 10px 18px #48280f38}.seam{border-block:2px dashed #ffdda775;padding:12px}.plate{margin:auto;width:84%;max-width:300px;border-radius:17px;background:linear-gradient(118deg,#ba8846,#fff1ba 31%,#d5a85e 69%,#ffe6a6);box-shadow:0 3px 4px #301e0e80,inset 0 0 0 2px #fff6;position:relative;color:#412b12;padding:16px 24px}.plate:before,.plate:after{content:'';position:absolute;top:46%;left:9px;width:9px;height:9px;border-radius:50%;background:#825b2d;box-shadow:1px 1px white}.plate:after{left:auto;right:9px}.plate svg{display:block;width:100%}.stage small{padding:0 18px 18px}.item{display:grid;grid-template-columns:1.5fr 1fr auto;gap:12px;align-items:center}.item small{display:block}.item a{font-weight:bold}footer{margin:24px 0}summary{cursor:pointer;font-weight:bold}details{margin-top:18px}.kicker{font:bold 12px Arial;letter-spacing:2px;color:#96502c}
+@media(max-width:700px){.split{display:block}.item{grid-template-columns:1fr auto}.item a{grid-column:1/-1}nav button{font-size:14px;padding:11px 8px;flex:1}main{padding-top:24px}header{font-size:14px}.stage{padding-top:20px}}
+</style>
+<header><strong>DarkPawPet</strong><a id="shop" href="https://darkpawpet.com/?utm_source=pet_collar_tools&amp;utm_medium=referral&amp;utm_campaign=collar_guide&amp;utm_content=header">Visit store ↗</a></header>
+<main><div class="kicker">FREE COLLAR TOOLS</div><h1>Find their fit.</h1><p>Check sizes across styles, try an engraving and compare the details.</p>
+<nav aria-label="Tools"><button data-id="size">Size finder</button><button data-id="engrave">Engraving</button><button data-id="compare">Materials</button></nav>
+<section id="size"><div class="split"><div class="pane"><h2>Dog collar size</h2><p>Use a soft tape where the collar sits. Leave room for two flat fingers as you measure.</p>
+<label for="measure">Neck measurement</label><div class="row"><input id="measure" inputmode="decimal" type="number" min="0" step="any" placeholder="13.4"><select id="unit" aria-label="Units"><option>in</option><option>cm</option></select></div>
+<p><button id="sample">Try 13.4 inches</button></p><small>We use the centimeter charts. Rounded inch labels on product pages may differ.</small>
+<details><summary>Why do two sizes fit?</summary><p>Adjustable ranges overlap. Compare the limits under each size. A measurement right at a limit leaves no room to adjust in that direction. Double-check the fit before use.</p></details></div>
+<div class="pane green"><div class="kicker">MATCHING SIZES</div><div id="matches" aria-live="polite"></div><p><small>The cowhide collar lists strap length only, so we leave it out of neck sizing.</small></p></div></div></section>
+<section id="engrave" hidden><div class="split"><div class="pane"><h2>Pet engraving preview</h2><label for="styleChoice">Collar style</label><select id="styleChoice"></select><label for="pet">Pet name</label><input id="pet" autocomplete="off" placeholder="ShanShan"><label for="phone">Phone number</label><input id="phone" type="tel" autocomplete="off" placeholder="555-0100"><p><small>Text stays in this tab. Enter it again on the product page to order.</small></p><a class="cta" id="order">View this style ↗</a></div>
+<div class="stage"><b id="place"></b><div class="strap"><div class="seam"><div class="plate"><svg viewBox="0 0 240 78" fill="currentColor" text-anchor="middle"><text id="topLine" x="120" y="32" font-weight="bold"></text><text id="bottomLine" x="120" y="66"></text></svg></div></div></div><small id="hint"></small><small>Illustrative layout only. Hardware, finish, type size and character limits may vary.</small></div></div></section>
+<section id="compare" hidden><div class="pane"><h2>Compare collar materials</h2><p>Where will the engraving go? Which styles include a leash?</p><div id="styles"></div></div></section>
+<footer>Based on DarkPawPet product charts · Dec 2026 · <a href="https://github.com/yongzhicheng492-cmyk/pet-collar-tools">Open source on GitHub</a></footer></main>
+<script>
+const products=[
+ {
+  "name": "Leather walk set",
+  "detail": "Leather · 5 ft leash",
+  "metal": "Brass plate",
+  "color": "#80452f",
+  "url": "https://darkpawpet.com/products/personalized-genuine-leather-dog-collar-leash-set",
+  "ranges": [
+   [
+    20,
+    28
+   ],
+   [
+    24,
+    32
+   ],
+   [
+    28,
+    38
+   ],
+   [
+    35,
+    45
+   ],
+   [
+    43,
+    55
+   ],
+   [
+    50,
+    62
+   ]
+  ]
+ },
+ {
+  "name": "Velvet walk set",
+  "detail": "Padded velvet · 4 ft leash",
+  "metal": "Buckle",
+  "color": "#46645c",
+  "url": "https://darkpawpet.com/products/personalized-velvet-pet-collar-leash-set-custom-engraved-for-cats-small-to-medium-dogs",
+  "ranges": [
+   [
+    20,
+    30
+   ],
+   [
+    30,
+    40
+   ],
+   [
+    35,
+    50
+   ],
+   [
+    40,
+    60
+   ]
+  ]
+ },
+ {
+  "name": "Vegan leather",
+  "detail": "PU · neoprene lining",
+  "metal": "Steel plate",
+  "color": "#be806c",
+  "url": "https://darkpawpet.com/products/personalized-vegan-leather-pet-collar",
+  "ranges": [
+   [
+    18,
+    27
+   ],
+   [
+    23,
+    32
+   ],
+   [
+    28,
+    37
+   ],
+   [
+    35,
+    45
+   ],
+   [
+    42,
+    55
+   ]
+  ]
+ },
+ {
+  "name": "Plaid & denim",
+  "detail": "Woven fabric · mesh lining",
+  "metal": "Buckle",
+  "color": "#425775",
+  "url": "https://darkpawpet.com/products/personalized-plaid-denim-dog-collar-custom-engraved-quick-release-buckle-with-breathable-padded-mesh",
+  "ranges": [
+   [
+    26,
+    42
+   ],
+   [
+    31,
+    50
+   ],
+   [
+    38,
+    60
+   ]
+  ]
+ },
+ {
+  "name": "Cowhide collar",
+  "detail": "Brown cowhide · contrast stitching",
+  "metal": "Buckle",
+  "color": "#68341e",
+  "url": "https://darkpawpet.com/products/genuine-leather-dog-collar-quick-release-buckle",
+  "ranges": []
+ }
+]
+const $=id=>document.getElementById(id)
+const link=(p,source)=>p.url+'?utm_source=pet_collar_tools&utm_medium=referral&utm_campaign=collar_guide&utm_content='+source
+const buttons=[...document.querySelectorAll('nav button')]
+function show(){
+ const id=buttons.some(b=>'#'+b.dataset.id===location.hash)?location.hash.slice(1):'size'
+ buttons.forEach(b=>{
+  const active=b.dataset.id===id
+  $(b.dataset.id).hidden=!active
+  if(active)b.setAttribute('aria-current','page')
+  else b.removeAttribute('aria-current')
+ })
+ if(id==='engrave')preview()
+}
+buttons.forEach(b=>b.onclick=()=>{location.hash=b.dataset.id})
+window.onhashchange=show
+const input=$('measure'),unit=$('unit')
+let cm
+function calculate(){
+ cm=input.valueAsNumber*(unit.value==='in'?2.54:1)
+ render()
+}
+function render(){
+ const box=$('matches')
+ if(!(cm>0&&Number.isFinite(cm))){
+ box.textContent='Enter a positive neck measurement to compare four size charts.'
+ return
+ }
+ const lines=[]
+ for(const [i,p] of products.entries()){
+ const hits=p.ranges.map(([lo,hi],j)=>{
+ const size=['XS','S','M','L','XL','2XL'][j+(i===3?1:0)]
+ if(cm>=lo-1e-9&&cm<=hi+1e-9)return size+' ('+lo+'–'+hi+' cm)'
+ }).filter(Boolean)
+ if(hits.length)lines.push('<div><a href="'+link(p,'size')+'">'+p.name+' ↗</a><small>'+hits.join(' · ')+'</small></div>')
+ }
+ box.innerHTML='<h3>'+Number(cm.toFixed(3))+' cm · '+Number((cm/2.54).toFixed(3))+' in</h3>'+(lines.join('')||'Outside the available 18–62 cm range. Check your units and measure again.')
+}
+input.oninput=calculate
+unit.onchange=()=>{
+ if(Number.isFinite(cm))input.value=Number((cm/(unit.value==='in'?2.54:1)).toFixed(5))
+ render()
+}
+$('sample').onclick=()=>{unit.value='in';input.value=13.4;calculate()}
+products.forEach((p,i)=>{
+ $('styleChoice').add(new Option(p.name,i))
+ $('styles').insertAdjacentHTML('beforeend','<div class="item"><div><b>'+p.name+'</b><small>'+p.detail+'</small></div><span>'+p.metal+'</span><a href="'+link(p,'materials')+'">See collar ↗</a></div>')
+})
+function preview(){
+ const p=products[$('styleChoice').selectedIndex]
+ $('order').href=link(p,'engraving')
+ $('place').textContent=p.name+' · '+p.metal
+ document.querySelector('.strap').style.background=p.color
+ document.querySelector('.plate').style.filter=p.metal==='Steel plate'?'grayscale(1)':''
+ let tight=false
+ for(const [id,key,base] of [['topLine','pet',32],['bottomLine','phone',22]]){
+ const node=$(id)
+ node.textContent=$('pet').value.trim()||$('phone').value.trim()?$(key).value.trim():$(key).placeholder
+ node.setAttribute('font-size',base)
+ const scale=Math.min(1,226/(node.getComputedTextLength()||1))
+ node.setAttribute('font-size',base*scale)
+ if(scale<.72)tight=true
+ }
+ $('hint').textContent=tight?'Text looks crowded. Try a shorter line.':''
+}
+for(const key of ['styleChoice','pet','phone'])$(key).oninput=preview
+calculate()
+show()
+</script></html>
