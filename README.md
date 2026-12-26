@@ -2,6 +2,9 @@
 
 A free dog collar size calculator, two-line pet engraving preview and material comparison for [DarkPawPet](https://darkpawpet.com/?utm_source=pet_collar_tools&utm_medium=referral&utm_campaign=collar_guide&utm_content=readme).
 
+**[Find a collar size](https://yongzhicheng492-cmyk.github.io/pet-collar-tools/#size) · [Preview engraving](https://yongzhicheng492-cmyk.github.io/pet-collar-tools/#engrave) · [Compare materials](https://yongzhicheng492-cmyk.github.io/pet-collar-tools/#compare)**
+
+## Run locally
 Open index.html in a browser. No build, server, dependencies or sign-in required. For GitHub Pages serve the folder containing index.html. Link directly to #size, #engrave or #compare.
 
 ## Example
